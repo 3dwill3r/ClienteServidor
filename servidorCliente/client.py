@@ -11,7 +11,10 @@ def build_message():
 
     # completar implementação
 
-    return "TEST"
+    operacao = input("Selecione uma operação: ")
+    entrada = input("Informe a entrada: ")
+
+    return f"{operacao}:{entrada}"
 
 
 def start_client():
